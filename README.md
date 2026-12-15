@@ -2,8 +2,8 @@
 
 Versiones para uso personal no comercial de Haku, por Luciano.
 
-- [Windows 2.19 · x64](https://raw.githubusercontent.com/mezzera/haku-actualizaciones/main/windows-2.19.0.0.exe)
-- [Mobile 0.20 · Android 9 o superior](https://raw.githubusercontent.com/mezzera/haku-actualizaciones/main/mobile-20.apk)
+- [Windows 2.23 · x64](https://raw.githubusercontent.com/mezzera/haku-actualizaciones/main/windows-2.23.0.0.exe)
+- [Mobile 0.25 · Android 9 o superior](https://raw.githubusercontent.com/mezzera/haku-actualizaciones/main/mobile-25.apk)
 - [TV 0.9 · Android TV o Google TV 9 o superior](https://raw.githubusercontent.com/mezzera/haku-actualizaciones/main/tv-9.apk)
 
 Cerrá Haku en Windows antes de ejecutar el instalador. En Android, elegí Actualizar sin desinstalar. En las siguientes versiones usá **Buscar actualizaciones** en el menú de Windows, en Ajustes de Mobile o en Dispositivos de TV. Android solicita confirmación del sistema.
